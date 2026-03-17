@@ -1,0 +1,17 @@
+Source: node-exporter
+Section: net
+Priority: optional
+Maintainer: Petr Bena <petr@bena.rocks>
+Build-Depends: debhelper-compat (= 12),
+ golang-any
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+
+Package: node-exporter
+Architecture: any
+Depends: ${misc:Depends}, adduser
+Description: Prometheus exporter for machine metrics
+ Prometheus Node Exporter exposes a wide variety of hardware and kernel
+ related metrics from Linux and other UNIX-like systems.
+ .
+ This package provides the node_exporter daemon and a systemd service unit.

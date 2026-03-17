@@ -1,0 +1,2 @@
+debian/build/node_exporter usr/bin/
+packaging/node_exporter.default etc/default/node_exporter

@@ -1,0 +1,5 @@
+node-exporter (1.10.2-1) unstable; urgency=medium
+
+  * Package Prometheus node_exporter as a systemd service.
+
+ -- Petr Bena <petr@bena.rocks>  Sat, 07 Mar 2026 13:15:00 +0100

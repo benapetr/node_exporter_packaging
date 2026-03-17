@@ -1,0 +1,17 @@
+[Unit]
+Description=Prometheus Node Exporter
+Documentation=https://github.com/prometheus/node_exporter
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=prometheus
+Environment=OPTIONS=
+EnvironmentFile=-/etc/default/node_exporter
+EnvironmentFile=-/etc/sysconfig/node_exporter
+ExecStart=/usr/bin/node_exporter $OPTIONS
+Restart=on-failure
+RestartSec=5s
+
+[Install]
+WantedBy=multi-user.target
